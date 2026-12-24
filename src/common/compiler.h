@@ -1,0 +1,4 @@
+
+#define _attribute_ble_data_retention_
+#define _attribute_data_retention_
+#define _attribute_ram_code_

@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: Apache-2.0
+
+menu "Telink BLE Host"
+
+config TLK_BLE_HOST
+    bool "Telink BLE Host Support"
+    default n
+    select TLK_API_TIME
+    select TLK_MEMORY_HEAP
+    help
+        Enable Telink BLE Host support
+
+endmenu
